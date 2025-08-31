@@ -1,0 +1,16 @@
+.child{
+    position: absolute;
+    left: 12%;
+    top: 15%;
+    height: 65vh;
+    width: 120vh;
+    background-color: whitesmoke;
+    display: grid;
+    resize: both;
+    overflow: auto;
+    gap: 60px;
+    padding: 200px;
+    border: sandybrown;
+    grid-template-rows: repeat(3, 380px);
+    grid-template-columns: repeat(2, 860px);
+}
