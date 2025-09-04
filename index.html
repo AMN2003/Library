@@ -7,14 +7,23 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <ol>
-        <div id="container">
-            
-        </div>
-    </ol>
-    <button id="new-book">Add New Book</button>
-    <script src="script.js">
+    <div id="container">
+        <div class="child"></div>
+        <button class="remove-button"></button>
+    </div>
+    <button id="showFormBtn">Add Book</button>
 
+    <form id="bookForm" style="display: none;">
+      <input type="text" placeholder="Title" id="title" >
+      <input type="number" placeholder="Pages" id="pages">
+      <select id="status">
+        <option value="read">Read</option>
+        <option value="unread">Unread</option>
+      </select>
+      <button type="submit" id="submit">Submit</button>
+    </form>
+    <script src="script.js">
+    
     </script>
 </body>
 </html>

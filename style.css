@@ -1,16 +1,38 @@
-.child{
-    position: absolute;
-    left: 12%;
-    top: 15%;
-    height: 65vh;
-    width: 120vh;
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+  gap: 20px;
+  padding: 20px;
+}
+.card {
     background-color: whitesmoke;
-    display: grid;
-    resize: both;
-    overflow: auto;
-    gap: 60px;
-    padding: 200px;
-    border: sandybrown;
-    grid-template-rows: repeat(3, 380px);
-    grid-template-columns: repeat(2, 860px);
+    padding: 28px;
+    width: 30%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: x-large;
+    border: 2px solid sandybrown;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.card .h2{
+    color: aqua;
+}
+
+#bookForm {
+  position: absolute;
+  top: 50%;
+  left: 80%;
+  width: 20%;
+  transform: translate(-60%, -60%);
+  background: whitesmoke;
+  padding: 40px;
+  border: 2px solid sandybrown;
+  display: none;
+}
+.remove-button{
+    width: 20%;
+    height: 20%;
+    font-size: large;
+    
 }
